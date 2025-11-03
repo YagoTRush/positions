@@ -57,6 +57,7 @@ main{
     min-height: calc(100svh - 9.8rem);
     padding-block: 3rem;
     text-align: center;
+    margin-top: 9.8rem;
 }
 
 .main-container{
